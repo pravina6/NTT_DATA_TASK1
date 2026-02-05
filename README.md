@@ -125,7 +125,7 @@ employee\_management/
 
 
 
-<img width="1920" height="1008" alt="login" src="https://github.com/user-attachments/assets/087de043-3abd-4bf1-8568-e14cedc88002" />
+<img width="500" height="500" alt="login" src="https://github.com/user-attachments/assets/087de043-3abd-4bf1-8568-e14cedc88002" />
 
 
 
