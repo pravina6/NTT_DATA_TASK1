@@ -134,7 +134,8 @@ employee\_management/
 
 
 
-!\[Employee List](screenshots/employee\_list.png)
+<img width="500" height="500" alt="employee_list" src="https://github.com/user-attachments/assets/8bbfe459-b8a5-4335-9ed0-298fb8c9b11a" />
+
 
 
 
@@ -142,7 +143,8 @@ employee\_management/
 
 
 
-!\[Add Employee](screenshots/add\_employee.png)
+<img width="500" height="500" alt="add_employee" src="https://github.com/user-attachments/assets/a35345a2-d39b-4924-8a86-aee7003b6e41" />
+
 
 
 
@@ -150,7 +152,8 @@ employee\_management/
 
 
 
-!\[AI Suggest](screenshots/ai\_suggest.png)
+<img width="500" height="500" alt="ai_suggest" src="https://github.com/user-attachments/assets/a1a4daea-184a-42bb-a283-6c96ccdba80d" />
+
 
 
 
@@ -158,7 +161,8 @@ employee\_management/
 
 
 
-!\[Admin Panel](screenshots/admin\_panel.png)
+<img width="500" height="500" alt="admin_panel" src="https://github.com/user-attachments/assets/58cd7558-34c4-4156-9d8e-0eed8ad379d9" />
+
 
 
 
