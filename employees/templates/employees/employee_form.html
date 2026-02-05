@@ -1,0 +1,54 @@
+<!-- Form used to add/update employee details -->
+{% extends "employees/base.html" %}
+{% block title %}Employee Form{% endblock %}
+
+{% block content %}
+<h1 class="page-title">{% if employee %}Edit Employee{% else %}Add Employee{% endif %}</h1>
+<p class="subtitle">Fill all fields properly and click save.</p>
+
+<div class="form">
+    <form method="post">
+        {% csrf_token %}
+
+        <div class="form-row">
+            <label>Employee ID</label>
+            {{ form.emp_id }}
+        </div>
+
+        <div class="form-row">
+            <label>Name</label>
+            {{ form.name }}
+        </div>
+
+        <div class="form-row">
+            <label>Department</label>
+            {{ form.department }}
+        </div>
+
+        <div class="form-row">
+            <label>Role</label>
+            {{ form.role }}
+        </div>
+
+        <div class="form-row">
+            <label>Experience (Years)</label>
+            {{ form.experience_years }}
+        </div>
+
+        <div class="form-row">
+            <label>Skills (comma separated)</label>
+            {{ form.skills }}
+        </div>
+
+        <div class="form-row">
+            <label>Email</label>
+            {{ form.email }}
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Save</button>
+            <a class="btn btn-outline" href="{% url 'employee_list' %}">Back</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

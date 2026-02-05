@@ -1,0 +1,21 @@
+<!-- AI feature page: suggests role based on skills input -->
+{% extends 'employees/base.html' %}
+
+{% block content %}
+<h2>AI Role Suggestion</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <label>Enter Skills (comma separated):</label><br><br>
+    <input type="text" name="skills" placeholder="python, django, sql" style="width:300px;">
+    <br><br>
+    <button type="submit">Suggest Role</button>
+</form>
+
+{% if role %}
+    <h3>Suggested Role: {{ role }}</h3>
+{% endif %}
+
+<br>
+<a href="{% url 'employee_list' %}">Back</a>
+{% endblock %}

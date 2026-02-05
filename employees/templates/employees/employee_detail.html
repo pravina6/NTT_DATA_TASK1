@@ -1,0 +1,21 @@
+{% extends "employees/base.html" %}
+{% block title %}Employee Detail{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Employee Detail</h1>
+
+<div class="card">
+    <p><b>Employee ID:</b> {{ employee.emp_id }}</p>
+    <p><b>Name:</b> {{ employee.name }}</p>
+    <p><b>Department:</b> {{ employee.department }}</p>
+    <p><b>Role:</b> {{ employee.role }}</p>
+    <p><b>Experience:</b> {{ employee.experience_years }} years</p>
+    <p><b>Skills:</b> {{ employee.skills }}</p>
+    <p><b>Email:</b> {{ employee.email }}</p>
+
+    <div class="form-actions">
+        <a class="btn btn-edit" href="{% url 'employee_edit' employee.emp_id %}">Edit</a>
+        <a class="btn btn-outline" href="{% url 'employee_list' %}">Back</a>
+    </div>
+</div>
+{% endblock %}

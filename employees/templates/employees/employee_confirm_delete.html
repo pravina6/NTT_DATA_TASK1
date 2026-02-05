@@ -1,0 +1,18 @@
+{% extends "employees/base.html" %}
+{% block title %}Confirm Delete{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Confirm Delete</h1>
+
+<div class="card">
+    <p>Are you sure you want to delete <b>{{ employee.name }}</b> ({{ employee.emp_id }})?</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <div class="form-actions">
+            <button class="btn btn-delete" type="submit">Yes, Delete</button>
+            <a class="btn btn-outline" href="{% url 'employee_list' %}">Cancel</a>
+        </div>
+    </form>
+</div>
+{% endblock %}
