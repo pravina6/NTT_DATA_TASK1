@@ -7,11 +7,11 @@ class Employee(models.Model):
     name = models.CharField(max_length=100)
     # Department name (IT/HR/Finance)
     department = models.CharField(max_length=50)
-    # Job role (can be auto-suggested by AI)
+    # Job role 
     role = models.CharField(max_length=100, blank=True)
     # Years of experience (number)
     experience_years = models.PositiveIntegerField()
-    # Skills entered by user (used for AI role suggestion)
+    # Skills entered by user 
     skills = models.TextField()
     # Email of employee
     email = models.EmailField(unique=True)
